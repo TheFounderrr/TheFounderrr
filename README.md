@@ -1,4 +1,6 @@
 
+<img src="./banner.png" width="100%" alt="TheFounder Banner" />
+
 <div align="center">
 
 # THEFOUNDERRR
